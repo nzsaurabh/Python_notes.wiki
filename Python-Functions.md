@@ -2,6 +2,10 @@
 
 Created within the function versus global. Use global x to call object/var in the user environment.
 
+## Enumerate
+* To return the iteration number in python loops. 
+* use list() to capture the output in a list where 0 element is iteration number or index
+
 ## Handling exceptions in functions
 See code in [python_basics.py](https://github.com/nzsaurabh/Python_notes/blob/python_basics/python_basics.py)
 
