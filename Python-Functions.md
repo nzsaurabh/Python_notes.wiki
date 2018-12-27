@@ -3,6 +3,7 @@
 Created within the function versus global. Use global x to call object/var in the user environment.
 
 ## Handling exceptions in functions
+See code in [python_basics.py](https://github.com/nzsaurabh/Python_notes/blob/python_basics/python_basics.py)
 
 Use try, except blocks for:
 * custom error messages and 
