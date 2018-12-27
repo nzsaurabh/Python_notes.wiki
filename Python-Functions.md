@@ -10,4 +10,6 @@ Use try, except blocks for:
 
 We can also add else: and finally: statements to try blocks
 * may use finally to let the/another script run in spite of the errors
+* not so popular as just try, except
+
 
