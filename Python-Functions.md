@@ -7,3 +7,7 @@ Created within the function versus global. Use global x to call object/var in th
 Use try, except blocks for:
 * custom error messages and 
 * so that the code doesn't stop running in a loop.
+
+We can also add else: and finally: statements to try blocks
+* may use finally to let the/another script run in spite of the errors
+
