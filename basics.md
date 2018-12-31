@@ -10,6 +10,6 @@ change end of line using kwarg end = ''
 * use list() to capture the output in a list where 0 element is iteration number or index
 
 # for loops
-* numpy arrays: np.nditer(x)
-* dictionaries: key, value in x.items()
-* pandas data frame: rowlabel, rowdata in x.iterrows()
+* numpy arrays: `np.nditer(x)`
+* dictionaries: `key, value in x.items()`
+* pandas data frame: `rowlabel, rowdata in x.iterrows()`
