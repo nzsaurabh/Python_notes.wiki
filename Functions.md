@@ -28,7 +28,7 @@ We can also add else: and finally: statements to try blocks
 
 `# Use map() to apply a lambda function over spells: shout_spells`
 
-`shout_spells = list(map(lambda item: item + '!!!', spells))`
+`shout_spells_list = list(map(lambda item: item + '!!!', spells))`
 
 `print(shout_spells_list)`
 
