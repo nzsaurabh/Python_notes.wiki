@@ -12,4 +12,4 @@ change end of line using kwarg end = ''
 # for loops
 * numpy arrays: `np.nditer(x)`
 * dictionaries: `key, value in x.items()`
-* pandas data frame: `rowlabel, rowdata in x.iterrows()`
+* pandas data frame: `rowlabel, rowseries in x.iterrows()`
