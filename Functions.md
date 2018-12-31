@@ -1,4 +1,4 @@
-# method vs. function
+# Method vs. Function
 * method is a built in function that depends on the type of object being applied
 * Example, .upper() is a method but can also be applied as a function
 * Hence, the following statement returns True
