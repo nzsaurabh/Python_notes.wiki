@@ -1,8 +1,14 @@
-## Dependencies on objects and variables
+# method vs. function
+* method is a built in function that depends on the type of object being applied
+* hence, .upper() is a method but can also be applied as a function
+* Hence, the following statement returns True
+`str.upper(mantra) == mantra.upper()`
+
+# Dependencies on objects and variables
 
 Created within the function versus global. Use global x to call object/var in the user environment.
 
-## Handling exceptions in functions
+# Handling exceptions in functions
 See code in [python_functions.py](https://github.com/nzsaurabh/Python_notes/blob/python_basics/python_functions.py)
 
 Use try, except blocks for:
