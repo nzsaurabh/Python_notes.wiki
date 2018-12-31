@@ -22,14 +22,16 @@ We can also add else: and finally: statements to try blocks
 # lambda, map and filter
 * one line anonymous functions - need not be available in the environment
 * map applies lambda functions to all elements in a list or other object(exceptions?)
-* need to convert map objects to a list (as we did with enumerate objects)
+* filter uses the function like an If condition to subset the list
+* need to convert map and filter objects to a list (as we did with enumerate objects)
 
 `spells = ["protego", "accio", "expecto patronum", "legilimens"]`
-
-`# Use map() to apply a lambda function over spells: shout_spells`
 
 `shout_spells_list = list(map(lambda item: item + '!!!', spells))`
 
 `print(shout_spells_list)`
 
 `['protego!!!', 'accio!!!', 'expecto patronum!!!', 'legilimens!!!']`
+
+`filtered_list = list(filter(lambda x: len(x) > 7, spells))`
+
