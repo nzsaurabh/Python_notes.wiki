@@ -27,7 +27,9 @@ We can also add else: and finally: statements to try blocks
 `spells = ["protego", "accio", "expecto patronum", "legilimens"]`
 
 `# Use map() to apply a lambda function over spells: shout_spells`
+
 `shout_spells = list(map(lambda item: item + '!!!', spells))`
 
 `print(shout_spells_list)`
+
 `['protego!!!', 'accio!!!', 'expecto patronum!!!', 'legilimens!!!']`
