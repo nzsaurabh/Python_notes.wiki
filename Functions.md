@@ -4,9 +4,10 @@
 * Hence, the following statement returns True
 `str.upper(mystring) == mystring.upper()`
 
-# Dependencies on objects and variables
-
-Created within the function versus global. Use `global x` to call object/var in the user environment.
+# local vs Global vs non-local
+* local - object / variable created within the function is local
+* Use `global x` to call object/var in the user environment.
+* Use `nonlocal x` in nested functions to refer to `x` created in enclosing function.
 
 # Handling exceptions in functions
 See code in [python_functions.py](https://github.com/nzsaurabh/Python_notes/blob/python_basics/python_functions.py)
