@@ -13,3 +13,6 @@ change end of line using kwarg end = ''
 * numpy arrays: `np.nditer(x)`
 * dictionaries: `key, value in x.items()`
 * pandas data frame: `rowlabel, rowseries in x.iterrows()`
+
+# convert string to object, function or method name
+`type(eval('tuple'))`
