@@ -10,6 +10,10 @@
 * Use `nonlocal x` in nested functions to refer to `x` created in enclosing function.
 * order is local > nonlocal > global > builtin
 
+# Misc
+* Single asterisk followed by argument name as in `*args` converts all args to a tuple accessible in the function
+* Double asterisk followed by keyword argument as in `**kwargs`converts all to a dictionary accessible in the function
+
 # Handling exceptions in functions
 See code in [python_functions.py](https://github.com/nzsaurabh/Python_notes/blob/python_basics/python_functions.py)
 
